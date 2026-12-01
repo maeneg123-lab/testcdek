@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>тест сдэк</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="index_page">
+        <h1>поиск</h1>
+        <div class="services">
+            <a href="/" class="button"><button>поиск</button></a>
+            <a href="/destanttest" class="button"><button>расчет</button></a>
+            <a href="/create_order" class="button"><button>заказ</button></a>
+        </div>
+        <form action="/submit" method="post">
+            <input type="text" name="name" placeholder="введите город" required>
+            <button type="submit" style="background-color: #F97316;">найти пункты</button>
+        </form>
+         <table class="price-table">
+            <thead>
+                <tr>
+                    <th>имя</th>
+                    <th>код</th>
+                    <th>код страны</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for r in result %}
+                <tr>
+                    <td>{{ r.Name }}</td>
+                    <td>{{ r.Code }}</td>
+                    <td>{{ r.Ccode }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

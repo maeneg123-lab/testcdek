@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>тест сдэк</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="index_page">
+        <h1>расчет</h1>
+        <div class="services">
+            <a href="/" class="button"><button>поиск</button></a>
+            <a href="/destanttest" class="button"><button>расчет</button></a>
+            <a href="/create_order" class="button"><button>заказ</button></a>
+        </div>
+        <form action="/order" method="post">
+            <input type="text" name="city" placeholder="введите город" required>
+            <input type="text" name="addres" placeholder="введите адрес" required>
+            <input type="text" name="name" placeholder="введите название товара" required>
+            <input type="text" name="weight" placeholder="введите вес товара" required>
+            <input type="text" name="cost" placeholder="введите цену товара" required>
+            <input type="text" name="amount" placeholder="введите количество товара" required>
+            <button type="submit" style="background-color: #F97316;">расчет</button>
+        </form>
+    </div>
+</body>
+</html>
